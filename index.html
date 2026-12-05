@@ -3,6 +3,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>电影学术品牌·晋师在场</title>
 <meta name="description" content="晋师在场：电影学术品牌，2023—2026，九场学术活动，十位行业嘉宾。">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:title" content="电影学术品牌·晋师在场">
+<meta property="og:description" content="晋师在场：电影学术品牌，2023—2026，九场学术活动，十位行业嘉宾。">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400&family=IBM+Plex+Mono:wght@300;400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0b0a09;--iv:#ECE5D6;--ash:#8f887b;--gold:#B8975A;--red:#8a2229;--rule:rgba(184,151,90,.28);--ser:'Noto Serif SC','Songti SC',serif;--disp:'Cormorant Garamond','Noto Serif SC',serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--ease:cubic-bezier(.2,.7,.1,1);--gap:clamp(24px,4vw,64px);--e-rise:cubic-bezier(.2,.03,.08,1);--e-fade:cubic-bezier(.4,0,.2,1);--e-wipe:cubic-bezier(.78,0,.14,1);--e-img:cubic-bezier(.14,.02,.06,1)}
@@ -199,7 +206,7 @@ footer .ft2{flex-wrap:wrap;display:flex;align-items:center;justify-content:cente
 footer .ft2 span{letter-spacing:.22em;margin-right:-.22em;background:linear-gradient(100deg,#ECE5D6 30%,#F0D79A 50%,#ECE5D6 70%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sm 7s linear infinite;filter:drop-shadow(0 0 22px rgba(184,151,90,.35))}
 footer .ft2 span+span{animation-delay:-1.2s}
 @keyframes sm{from{background-position:100% 0}to{background-position:-160% 0}}
-footer a{margin:7vh 0 8vh}
+footer .sp-launch{margin:6vh auto 0;max-width:44ch;font-size:clamp(.92rem,1.45vw,1.08rem);line-height:2;letter-spacing:.1em;color:var(--iv);opacity:.92;text-wrap:balance}footer .sp-launch a{margin:0;display:inline;font:inherit;letter-spacing:.08em;color:var(--gold);border-bottom:1px solid var(--gold);padding-bottom:2px;transition:color .3s,opacity .3s}footer .sp-launch a:hover{color:#F6EDD8;opacity:.88}footer a{margin:4.5vh 0 8vh}
 @media(prefers-reduced-motion:reduce){#founder::before,footer::before,footer .ft2 span{animation:none}.fd .nm span,.fd .ln{opacity:1;filter:none;transform:none;transition:none}}
 
 /* synopsis + stats refine */
@@ -253,11 +260,39 @@ h1,h2,h3,.sub,.cap,.tg,.cn p,.cl span,.pt h3{text-wrap:balance;line-break:strict
 html.lock{overflow:hidden}
 a:focus-visible,button:focus-visible{outline:1px solid var(--gold);outline-offset:5px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* === 升级增强：响应式排版、灯箱看图与多端稳定性 === */
+@view-transition{navigation:auto}
+figure.ph img{cursor:zoom-in;transition:opacity .9s var(--e-fade),transform 1.4s var(--e-img)}
+figure.ph:not(.ld) img{opacity:0}
+figure.ph.ld img{opacity:1}
+#lb{position:fixed;inset:0;z-index:200;background:rgba(8,7,6,.94);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);display:grid;grid-template-columns:64px minmax(0,1fr) 64px;align-items:center;opacity:0;visibility:hidden;transition:opacity .4s var(--ease),visibility .4s}
+#lb.on{opacity:1;visibility:visible}
+#lb figure{grid-column:2;display:grid;justify-items:center;gap:14px;max-height:100vh;padding:56px 0 36px;margin:0}
+#lb img{max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;border:1px solid var(--rule);box-shadow:0 24px 80px rgba(0,0,0,.85);transform:scale(.97);opacity:0;transition:transform .6s var(--ease),opacity .45s}
+#lb.on img.ok{transform:none;opacity:1}
+#lb figcaption{font:300 .85rem/1.6 var(--mono);letter-spacing:.14em;color:var(--iv);text-align:center}
+#lb button{all:unset;cursor:pointer;color:var(--iv);display:grid;place-items:center;height:100%;width:100%;opacity:.72;transition:opacity .3s,color .3s}
+#lb button:hover{opacity:1;color:var(--gold)}
+#lb button svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.3}
+#lb .lb-x{position:absolute;top:16px;right:clamp(20px,3vw,40px);width:auto;height:auto;padding:8px;font:300 .72rem/1.6 var(--mono);letter-spacing:.2em}
+#lb .lb-n{position:absolute;top:22px;left:clamp(20px,3vw,40px);font:300 .72rem/1 var(--mono);letter-spacing:.22em;color:var(--gold)}
+#lb.single .lb-p,#lb.single .lb-nx{visibility:hidden}
+@media(max-width:700px){#lb{grid-template-columns:44px minmax(0,1fr) 44px}.sp{flex-direction:column}.sp figure{flex:none;width:100%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
 </style></head><body>
 <div id="pg"></div><div id="cur"></div>
 <header class="bar"><a class="m" href="#hero">晋师在场 / Jinshi Zaichang</a><button id="tb" type="button" aria-expanded="false" aria-controls="toc">目录</button></header>
 <div id="toc"><button class="x" id="tx" type="button">关闭</button><nav id="tl"></nav></div>
 <main id="mm"></main>
+<div id="lb" role="dialog" aria-modal="true" aria-label="图片预览">
+  <span class="lb-n"></span>
+  <button class="lb-x" type="button">关闭</button>
+  <button class="lb-p" type="button" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="lb-nx" type="button" aria-label="下一张"><svg viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button>
+</div>
 <script>
 document.documentElement.className='js';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -326,7 +361,7 @@ $('#mm').innerHTML=`
 <section id="founder"><div class="w"><div class="fd rv"><h2 class="ft"><span>创始人</span><i></i><span>策展人</span></h2><div class="ln"></div><h3 class="nm"><span style="--i:0">白</span><span style="--i:1">杰</span></h3><p class="dt">2023.10 — 至今</p><p class="bio">将晋师在场逐步打造为涵盖放映、大师课与学术交流的电影学术品牌</p><p class="more"><a href="https://baijieportfolio.pages.dev/" target="_blank" rel="noopener">更多了解 ↗</a></p></div></div></section>
 <section id="curators"><div class="w"><div class="cd pr"><div class="cl rv"><span>出品方 &amp; 学术支持</span><small>Presented by</small></div><div class="cn"><p style="--i:0">山西师范大学·戏剧与影视学院</p></div><p class="more rv"><a href="https://ysxy.sxnu.edu.cn" target="_blank" rel="noopener">了解更多 ↗</a></p></div><div class="cc"><div class="cd"><div class="cl rv"><span>策展团队</span><small>Curators</small></div><div class="cn">${CU.map((n,i)=>`<p style="--i:${i}">${n}</p>`).join('')}</div></div><div class="cd"><div class="cl rv"><span>执行团队</span><small>Crew</small></div><div class="cn two">${CW.map((n,i)=>`<p style="--i:${i}">${n[0]}</p>`).join('')}</div></div></div><div class="cd vl"><div class="cl rv"><span>志愿者</span><small>Volunteers</small></div><div class="cn vol">${"申森昊 杜佳轩 吴昱颖 江玹青 申彬南 朱佳乐 刘海潮 邢恒源 郑品谦 张伟杰 刘睿孜 范玮萱 周家赫 李梓聪 闫博雅 华逸如".split(" ").map((n,i)=>`<p style="--i:${i%3}">${n}</p>`).join('')}</div></div></div></section>
 <section id="partners"><div class="w"><header class="sh rv"><h2>内容合作</h2></header><div class="pt">${PT.map((p,i)=>`<article class="rv" style="--d:${i%2}"><span class="m">${p[2]?num(i+1)+' — ':''}${p[1]}</span><h3>${gl(p[0],2)}</h3>${p[2]?`<p class="bio">${gl(p[2])}</p>`:''}</article>`).join('')}</div></div></section>
-<footer id="contact"><div class="w"><h2 class="rv ft2"><span>在场</span><span>是一种态度</span></h2><a href="mailto:shanshifilm@163.com">shanshifilm@163.com</a><p class="m">— Fin —</p></div></footer>`;
+<footer id="contact"><div class="w"><h2 class="rv ft2"><span>在场</span><span>是一种态度</span></h2><p class="sp-launch">为专业编剧开发的创作平台<a href="https://screenwriter-presence.pages.dev" target="_blank" rel="noopener noreferrer">编剧在场</a>现已上线，点击进入。</p><a href="mailto:shanshifilm@163.com">shanshifilm@163.com</a><p class="m">— Fin —</p></div></footer>`;
 /* 淡入 */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 $$('.rv,.ep,.ri').forEach(el=>io.observe(el));$$('.cn p').forEach(el=>io.observe(el));
@@ -354,4 +389,72 @@ document.addEventListener('pointerleave',()=>cur.style.opacity=0);
 const tcd=$('#tcd'),t0=performance.now();let lf=-1;
 let run=0;const tc=()=>{if(!run)return;const f=Math.floor((performance.now()-t0)/1000*24);if(f!==lf){lf=f;const p=n=>String(n).padStart(2,'0');tcd.textContent=`${p(Math.floor(f/86400))}:${p(Math.floor(f/1440)%60)}:${p(Math.floor(f/24)%60)}:${p(f%24)}`}requestAnimationFrame(tc)};
 new IntersectionObserver(([e])=>{if(e.isIntersecting&&!run){run=1;tc()}else if(!e.isIntersecting)run=0}).observe(hero);
+
+/* === 升级增强：多后缀图片自动容错（上传 webp/jpg/png 均可识别） + 防抖排版 + 高清灯箱 === */
+const EXTS=['webp','jpg','jpeg','png','JPG'];
+window.fbImg=function(img,isPh){
+  const k=img.dataset.k;
+  const idx=(+img.dataset.try||0)+1;
+  if(k && idx<EXTS.length){
+    img.dataset.try=idx;
+    img.src='images/'+k+'.'+EXTS[idx];
+    return;
+  }
+  const f=img.parentNode;
+  if(!f)return;
+  if(isPh){f.remove();schedLay();}else{img.remove();f.classList.add('ld');}
+};
+let layTimer=0;
+function schedLay(){clearTimeout(layTimer);layTimer=setTimeout(lay,60);}
+document.querySelectorAll('figure.ph img').forEach(img=>{
+  const m=(img.getAttribute('src')||'').match(/^images\/(.+)\.webp$/);
+  if(m){
+    img.dataset.k=m[1];
+    const isPh=!!img.closest('.sp, .wall');
+    img.onerror=function(){fbImg(this,isPh);};
+  }
+});
+const lb=$('#lb'),lbImg=$('#lb img'),lbCap=$('#lb figcaption'),lbN=$('#lb .lb-n');
+let lbSet=[],lbPos=0,lbLast=null;
+function showLb(i){
+  if(!lbSet.length)return;
+  lbPos=(i+lbSet.length)%lbSet.length;
+  const target=lbSet[lbPos];
+  lbImg.classList.remove('ok');
+  lbImg.onload=()=>lbImg.classList.add('ok');
+  lbImg.src=target.currentSrc||target.src;
+  lbImg.alt=target.alt||'';
+  const card=target.closest('article');
+  const title=card&&card.querySelector('h3')?card.querySelector('h3').textContent.trim():'';
+  lbCap.textContent=title||(target.alt||'');
+  lbN.textContent=lbSet.length>1?(lbPos+1)+' / '+lbSet.length:'';
+  lb.classList.toggle('single',lbSet.length<2);
+}
+function closeLb(){lb.classList.remove('on');document.documentElement.classList.remove('lock');if(lbLast)lbLast.focus();}
+document.addEventListener('click',e=>{
+  const img=e.target.closest&&e.target.closest('figure.ph img');
+  if(!img)return;
+  const sec=img.closest('section')||document;
+  lbSet=[...sec.querySelectorAll('figure.ph img')].filter(x=>x.offsetParent!==null&&x.naturalWidth>0);
+  if(!lbSet.length)return;
+  lbLast=document.activeElement;
+  showLb(lbSet.indexOf(img));
+  lb.classList.add('on');
+  document.documentElement.classList.add('lock');
+  $('.lb-x',lb).focus();
+});
+$('.lb-x').onclick=closeLb;
+$('.lb-p').onclick=()=>showLb(lbPos-1);
+$('.lb-nx').onclick=()=>showLb(lbPos+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')closeLb();});
+addEventListener('keydown',e=>{
+  if(!lb.classList.contains('on'))return;
+  if(e.key==='Escape')closeLb();
+  else if(e.key==='ArrowLeft')showLb(lbPos-1);
+  else if(e.key==='ArrowRight')showLb(lbPos+1);
+});
+let lbTx=null;
+lb.addEventListener('touchstart',e=>{lbTx=e.touches[0].clientX;},{passive:true});
+lb.addEventListener('touchend',e=>{if(lbTx===null)return;const d=e.changedTouches[0].clientX-lbTx;if(Math.abs(d)>45)showLb(lbPos+(d<0?1:-1));lbTx=null;});
+
 </script></body></html>
